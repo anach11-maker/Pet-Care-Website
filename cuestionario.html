@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PetCare_Cuestionario</title>
+        <link rel="stylesheet" href="cuestionario.css">
+        <style>
+        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+        </style>
+    </head>
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <form id="petForm">
+
+                <h2>¡Conozcamos a tu mascota! 🐾</h2>
+                <p>Responde estas preguntas para descubrir consejos y recomendaciones personalizadas para tu compañero.</p>
+
+                <fieldset class="form-group">
+                    <legend>1. ¿Cómo se llama tu mascota?</legend>
+
+                    <label for="petName">Nombre de tu mascota:</label>
+                    <input
+                        type="text"
+                        id="petName"
+                        name="petName"
+                        placeholder="Ej. Luna"
+                        maxlength="40"
+                        required
+                        >
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>2. ¿Qué tipo de mascota tienes?</legend>
+
+                    <label>
+                    <input
+                        type="radio"
+                        name="petType"
+                        value="perro"
+                        required
+                    >
+                    🐶 Perro
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petType"
+                    value="gato"
+                >
+                🐱 Gato
+                </label>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>3. ¿Qué edad tiene tu mascota?</legend>
+
+                <label for="petAge">Selecciona su etapa de vida:</label>
+
+                <select id="petAge" name="petAge" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="cachorro">Menos de 1 año</option>
+                    <option value="joven">De 1 a 3 años</option>
+                    <option value="adulto">De 4 a 7 años</option>
+                    <option value="senior">8 años o más</option>
+                </select>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>4. ¿Cómo es su pelaje?</legend>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petCoat"
+                    value="corto"
+                    required
+                >
+                Pelaje corto
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petCoat"
+                    value="largo"
+                >
+                Pelaje largo
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petCoat"
+                    value="rizado"
+                >
+                Pelaje rizado
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petCoat"
+                    value="sin"
+                >
+                Sin pelo
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petCoat"
+                    value="no-se"
+                >
+                No estoy seguro/a
+                </label>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>5. ¿Qué aspecto del cuidado te interesa más?</legend>
+
+                <label for="petConcern">Selecciona una opción:</label>
+
+                <select id="petConcern" name="petConcern" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="higiene">🧴 Higiene y baño</option>
+                    <option value="pelaje">🪮 Cuidado del pelaje</option>
+                    <option value="patas">🐾 Cuidado de las patas</option>
+                    <option value="bienestar">🧸 Bienestar y enriquecimiento</option>
+                    <option value="general">✨ Consejos generales</option>
+                </select>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>6. ¿Con qué frecuencia cepillas a tu mascota?</legend>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petBrushing"
+                    value="diario"
+                    required
+                >
+                Todos los días
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petBrushing"
+                    value="varias-veces"
+                >
+                Varias veces por semana
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petBrushing"
+                    value="semanal"
+                >
+                Una vez por semana
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petBrushing"
+                    value="nunca"
+                >
+                Casi nunca
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petBrushing"
+                    value="no-aplica"
+                >
+                No aplica a mi mascota
+                </label>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>7. ¿Qué actividades disfruta tu mascota?</legend>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petActivity"
+                    value="activa"
+                    required
+                >
+                🏃 Correr y jugar activamente
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petActivity"
+                    value="estimulacion"
+                >
+                🧩 Juguetes y juegos de estimulación
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petActivity"
+                    value="tranquila"
+                >
+                🛋️ Actividades tranquilas
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petActivity"
+                    value="variadas"
+                >
+                🐾 Una combinación de varias actividades
+                </label>
+                </fieldset>
+
+                <fieldset class="form-group">
+                <legend>8. ¿Qué te gustaría descubrir en Pet Care?</legend>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petPreference"
+                    value="consejos"
+                    required
+                >
+                Consejos de cuidado
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petPreference"
+                    value="higiene"
+                >
+                Ideas de higiene y aseo
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petPreference"
+                    value="actividades"
+                >
+                Actividades y juegos
+                </label>
+
+                <label>
+                <input
+                    type="radio"
+                    name="petPreference"
+                    value="todo"
+                >
+                Un poco de todo
+                </label>
+                </fieldset>
+
+            <div class="form-buttons">
+
+                <button type="submit">
+                Descubrir recomendaciones ✨
+                </button>
+
+                <button type="reset">
+                Reiniciar cuestionario
+                </button>
+            </div>
+            </form>
+
+
+<!-- Aquí JavaScript mostrará las recomendaciones -->
+
+<section id="results" aria-live="polite" hidden>
+
+    <h2 id="resultTitle"></h2>
+
+    <p id="resultIntro"></p>
+
+    <ul id="recommendations"></ul>
+
+</section>
+        </main>
+        <footer>
+            <nav>
+            <a href="index.html">Página Principal</a>
+            </nav>
+            <div class="copyright">
+                <p>&copy; 2022 Pet Care. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
