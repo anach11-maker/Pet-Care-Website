@@ -57,6 +57,7 @@ h1{
 
 h2{
     font-family: "Playfair Display";
+    text-align: center;
 }
 
 h3{
@@ -91,4 +92,25 @@ body{
 
 * {
     margin:0px;
+}
+
+.horses, .birds, .rabbits, .cats, .dogs{
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 1%;
+}
+
+#gatos, #perros, #conejos, #caballos, #aves{
+    margin: 3%;
+}
+
+.inuichi, .inuni,.inusan, .inuyon, .nekoichi, .nekoni, .nekosan, .nekoyon, .usagiichi, .usagini, .usagisan, .usagiyon, .toriichi, .torini, .torisan, .toriyon, .umaichi, .umani, .umasan, .umayon{
+    flex: 0 0 85%;
+    scroll-snap-align: center;
+    background-color: #A88462;
+    padding: 5% 3%;
+    margin: 2%;
+    border-radius: 2rem;
+    text-align: center;
 }
