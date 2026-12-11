@@ -85,7 +85,7 @@ h6{
 }
 
 body{
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
 }
