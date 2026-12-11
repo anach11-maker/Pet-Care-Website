@@ -36,7 +36,7 @@ body{
 #inicio {
     margin-bottom:2%;
     padding: 5%;
-    background-image: url("images/INICIO.png");
+    background-image: url("INICIO.png");
     background-size: cover;
     background-attachment: fixed;
     background-repeat: no-repeat;
@@ -48,7 +48,7 @@ body{
 }
 
 #testimonios{
-    background-image: url(images/TESTIMONIOS.png);
+    background-image: url(TESTIMONIOS.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     padding: 5%;
@@ -163,7 +163,7 @@ body{
     padding-bottom: 10%;
     padding-left: 5%;
     padding-right: 5%;
-    background-image: url("images/PETSCAT.png");
+    background-image: url("PETSCAT.png");
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -364,7 +364,7 @@ h6{
 
 .perros > a{
     display: inline-block;
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
     padding: 2%;
@@ -375,7 +375,7 @@ h6{
 
 .gatos > a{
     display: inline-block;
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
     padding: 2%;
@@ -386,7 +386,7 @@ h6{
 
 .conejos > a{
     display: inline-block;
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
     padding: 2%;
@@ -397,7 +397,7 @@ h6{
 
 .aves > a{
     display: inline-block;
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
     padding: 2%;
@@ -408,7 +408,7 @@ h6{
 
 .caballos > a{
     display: inline-block;
-    background-image: url(images/BACKGROUNDIMAGE.png);
+    background-image: url(BACKGROUNDIMAGE.png);
     background-repeat: repeat-x;
     background-repeat: repeat-y;
     padding: 2%;
